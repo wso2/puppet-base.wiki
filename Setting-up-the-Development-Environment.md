@@ -1,4 +1,4 @@
-Follow these steps to setup the development environment to easily test a WSO2 product puppet module.
+Follow these steps to setup the development environment to easily test a WSO2 product Puppet module.
 
 - Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 - Install [Vagrant](https://www.vagrantup.com/downloads.html)
@@ -12,7 +12,7 @@ Follow these steps to setup the development environment to easily test a WSO2 pr
 - Setup `PUPPET_HOME`
 
 ### Puppet Dev Vagrant Setup
-Every product  puppet repo has a testing environment based on Vagrant. When the VM starts, it copies the Puppet folder located by the environment variable `PUPPET_HOME` to a location inside the VM and runs a `puppet apply` based the given information. This information is specified in the `config.yaml` file and mainly includes,
+Every product  Puppet repo has a testing environment based on Vagrant. When the VM starts, it copies the Puppet folder located by the environment variable `PUPPET_HOME` to a location inside the VM and runs a `puppet apply` based on the given information. This information is specified in the `config.yaml` file and mainly includes,
 - Product name
 - Product version
 - Product profile
@@ -75,7 +75,7 @@ servers:
     cpu: 1
 ```
 
-- Navigate to `<PUPPET_SOURCE>/vagrant/` and run the following command.
+- Navigate to the `<PUPPET_SOURCE>/vagrant/` directory and run the following command.
 ```bash
 vagrant up
 ```
