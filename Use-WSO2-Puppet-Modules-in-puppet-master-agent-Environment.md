@@ -115,9 +115,12 @@ You can use different hostnames for agent nodes. Hostname entries should be upda
    > service puppetmaster restart
    ```  
 
-6. *Download following packages from the github pages.*  
+6. *Download following packages from the github pages.* 
+ 
    i. wso2-puppet-common-1.0.0.zip [\[https://github.com/wso2/puppet-common/releases/tag/v1.0.0\]](https://github.com/wso2/puppet-common/releases/tag/v1.0.0)
-   ii. wso2-wso2base-1.0.0.tar.gz [\[https://github.com/wso2/puppet-base/releases/tag/v1.0.0\]](https://github.com/wso2/puppet-base/releases/tag/v1.0.0)                                                                                   
+
+   ii. wso2-wso2base-1.0.0.tar.gz [\[https://github.com/wso2/puppet-base/releases/tag/v1.0.0\]](https://github.com/wso2/puppet-base/releases/tag/v1.0.0)  
+                                                                                 
    iii. wso2base-puppet-module-hieradata-1.0.0.zip [\[https://github.com/wso2/puppet-base/releases/tag/v1.0.0\]](https://github.com/wso2/puppet-base/releases/tag/v1.0.0) 
    
 
