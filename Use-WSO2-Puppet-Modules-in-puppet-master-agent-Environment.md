@@ -78,8 +78,10 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
 3. Edit ```etc/hostname``` file and set property hostname.  
 
    ```
-   qaa-node-1
+   default
    ```  
+You can use different hostnames for agent nodes. Hostname entries should be updated in site.pp and you can find the detail information in the coming steps.
+
 4. Edit ```/etc/hosts``` file of your Puppet  Agent.  
   
    ```
@@ -113,8 +115,11 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
    > service puppetmaster restart
    ```  
 
-6. *Download git repo files*  
-   i. git clone wso2/puppet-modules [\[1\]](https://github.com/wso2/puppet-modules) to a temp folder  
+6. *Download following packages from the github pages.*  
+   i. wso2-puppet-common-1.0.0.zip [\[https://github.com/wso2/puppet-common/releases/tag/v1.0.0\]](https://github.com/wso2/puppet-common/releases/tag/v1.0.0)
+   ii. wso2-wso2base-1.0.0.tar.gz [\[https://github.com/wso2/puppet-base/releases/tag/v1.0.0\]](https://github.com/wso2/puppet-base/releases/tag/v1.0.0)                                                                                   
+   iii. wso2base-puppet-module-hieradata-1.0.0.zip [\[https://github.com/wso2/puppet-base/releases/tag/v1.0.0\]](https://github.com/wso2/puppet-base/releases/tag/v1.0.0) 
+   
 
 7. *Prepare puppet modules*  
    i. Copy all modules in ```../puppet-modules/modules``` to ```/etc/puppet/environments/production/modules/```.  
