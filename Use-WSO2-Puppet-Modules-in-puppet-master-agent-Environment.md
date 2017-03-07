@@ -131,7 +131,7 @@ You can use different hostnames for agent nodes. Hostname entries should be upda
 
    i. Extract wso2-wso2base-1.0.0.tar.gz and rename the folder name as wso2base. Copy that folder to ```/etc/puppet/environments/production/modules/```.  
    
-   ii. Extract wso2-wso2am-2.1.0.tar.gz and rename the folder name as wso2am_runtime. Copy that folder to ```/etc/puppet/environments/production/modules/```.  
+   ii. Extract wso2-wso2am_runtime-2.1.0.tar.gz and rename the folder name as wso2am_runtime. Copy that folder to ```/etc/puppet/environments/production/modules/```.  
       
    iii. Install java module from puppet forge [\[2\]](https://forge.puppetlabs.com/7terminals/java).
 
