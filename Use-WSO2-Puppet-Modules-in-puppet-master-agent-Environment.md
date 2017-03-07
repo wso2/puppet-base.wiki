@@ -123,7 +123,7 @@ You can use different hostnames for agent nodes. Hostname entries should be upda
                                                                                  
    iii. wso2base-puppet-module-hieradata-1.0.0.zip [\[https://github.com/wso2/puppet-base/releases/tag/v1.0.0\]](https://github.com/wso2/puppet-base/releases/tag/v1.0.0)
    
-   iv. wso2-wso2am-2.1.0.tar.gz [\[https://github.com/wso2/puppet-apim/releases/tag/v2.1.0\]](https://github.com/wso2/puppet-apim/releases/tag/v2.1.0)
+   iv. wso2-wso2am_runtime-2.1.0.tar.gz [\[https://github.com/wso2/puppet-apim/releases/tag/v2.1.0\]](https://github.com/wso2/puppet-apim/releases/tag/v2.1.0)
    
    v. wso2am-runtime-puppet-module-hieradata-2.1.0.zip [\[https://github.com/wso2/puppet-apim/releases/tag/v2.1.0\]](https://github.com/wso2/puppet-apim/releases/tag/v2.1.0)
    
