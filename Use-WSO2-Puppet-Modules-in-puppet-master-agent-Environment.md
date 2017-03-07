@@ -176,7 +176,7 @@ You can use different hostnames for agent nodes. Hostname entries should be upda
     
     iii. Copy jdk installation file (e.g.: ```jdk-8u112-linux-x64.tar.gz```) to ```../modules/wso2base/files```  
     
-    iv. Add jdk version (home) and filename information to ```/etc/puppet/hieradata/production/common.yaml```  
+    iv. Add jdk version (home) and filename information to ```/etc/puppet/hieradata/production/wso2/common.yaml```  
     
     v. Add host entry to /etc/puppet/hieradata/production/wso2/common.yaml as follows
     ```   
