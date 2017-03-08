@@ -75,14 +75,7 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
    > apt-get update  
    > apt-get install puppet  
    ```  
-3. Edit ```etc/hostname``` file and set property hostname.  
-
-   ```
-   default
-   ```  
-You can use different hostnames for agent nodes. Hostname entries should be updated in site.pp and you can find the detail information in the coming steps.
-
-4. Edit ```/etc/hosts``` file of your Puppet  Agent.  
+3. Edit ```/etc/hosts``` file of your Puppet  Agent.  
   
    ```
    127.0.0.1 localhost  
