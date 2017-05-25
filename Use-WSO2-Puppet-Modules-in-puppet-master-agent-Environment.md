@@ -13,8 +13,8 @@
     * [Task 3 - Perform a catalog run to setup product instance](#task-3---set-facter-variables-and-perform-a-puppet-agent-run)
 
 ##Overview
-This will provide a sequence for you to follow in testing your WSO2 product of interest for a standalone deployment setup in a given puppet agent instance.  
-This can be considered as a guide to setting up your own Puppet Master/Agent environment given that you manually set up the instances.  
+
+This guide provides step by step instructions to configure Puppet Master/Agent setup to run WSO2 products.
 
 **Note**: Tested Operating systems.
 - Ubuntu 14.04
