@@ -51,7 +51,7 @@ First, we will install Puppet Master and Puppet Agent. Then we will configure bo
    ```  
 3. Check the puppet version as: ```puppet -V```.  
    Puppet version Should be 3.8.3 or higher.  
-4. Edit ```etc/hostname``` file and set property hostname.  
+4. Edit the hostname property in the ```etc/hostname``` file.  
 
    ```
    puppetmaster
@@ -86,7 +86,7 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
 ##### 2.2.1. Puppet Master  
 1. Login to Puppet Master as the super user.  
 2. Create a directory ```/etc/puppet/environments/production/```.  
-3. Modify ```/etc/puppet/puppet.conf``` file of Puppet Master appending the following to ```[main]``` and ```[master]``` sections accordingly.  
+3. Modify the Puppet Master ```/etc/puppet/puppet.conf``` file by appending the following to the ```[main]``` and ```[master]``` sections accordingly.  
 
    ```
    [main]
@@ -108,7 +108,7 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
    > service puppetmaster restart
    ```  
 
-6. *Download following packages from the github pages.* 
+6. *Download the following packages from the GitHub pages.* 
  
    i. wso2-puppet-common-1.0.0.zip [\[https://github.com/wso2/puppet-common/releases/tag/v1.0.0\]](https://github.com/wso2/puppet-common/releases/tag/v1.0.0)
 
