@@ -122,17 +122,17 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
    
 7. *Prepare puppet modules*  
 
-   i. Extract wso2-wso2base-1.0.0.tar.gz and rename the folder name as wso2base. Copy that folder to ```/etc/puppet/environments/production/modules/```.  
+   i. Extract wso2-wso2base-1.0.0.tar.gz, rename the folder name as wso2base, and copy that folder to ```/etc/puppet/environments/production/modules/```.  
    
-   ii. Extract wso2-wso2am_runtime-2.1.0.tar.gz and rename the folder name as wso2am_runtime. Copy that folder to ```/etc/puppet/environments/production/modules/```.  
+   ii. Extract wso2-wso2am_runtime-2.1.0.tar.gz, rename the folder name as wso2am_runtime,  and copy that folder to ```/etc/puppet/environments/production/modules/```.  
       
-   iii. Install java module from puppet forge [\[2\]](https://forge.puppetlabs.com/7terminals/java).
+   iii. Install the Java module from Puppet Forge [\[2\]](https://forge.puppetlabs.com/7terminals/java).
 
        ```bash
        > puppet module install 7terminals-java  
        ```  
    
-   iv. Install stdlib module from puppet forge [\[3\]](https://forge.puppetlabs.com/puppetlabs/stdlib).  
+   iv. Install stdlib module from Puppet Forge [\[3\]](https://forge.puppetlabs.com/puppetlabs/stdlib).  
 
        ```bash
        > puppet module install puppetlabs-stdlib  
@@ -149,12 +149,12 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
            :datadir: "/etc/puppet/hieradata/%{::environment}"
        ```
    
-   iii. Unzip wso2base-puppet-module-hieradata-1.0.0.zip and copy```hieradata``` folder to ```/etc/puppet/```. This is common hieradata.
+   iii. Unzip wso2base-puppet-module-hieradata-1.0.0.zip and copy the ```hieradata``` folder to ```/etc/puppet/```. This is common hieradata.
    
    iv. Unzip wso2am-runtime-puppet-module-hieradata-2.1.0.zip and copy```hieradata``` folder to ```/etc/puppet/```. This is API Manager hieradata.
    You need to merge common hieradata and API Manager hieradata.
    
-   v. Rename ```/etc/puppet/hieradata/dev -> /etc/puppet/hieradata/production```  
+   v. Rename ```/etc/puppet/hieradata/dev``` to ```/etc/puppet/hieradata/production```  
 
 9. *Prepare ```site.pp``` manifest*  
 
@@ -167,9 +167,9 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
     
     ii. Create folder ```../modules/wso2base/files```  
     
-    iii. Copy jdk installation file (e.g.: ```jdk-8u112-linux-x64.tar.gz```) to ```../modules/wso2base/files```  
+    iii. Copy JDK installation file (e.g.: ```jdk-8u112-linux-x64.tar.gz```) to ```../modules/wso2base/files```  
     
-    iv. Add jdk version (home) and filename information to ```../modules/wso2base/manifests/java.pp```  
+    iv. Add JDK version (home) and filename information to ```../modules/wso2base/manifests/java.pp```  
     
     v. Add host entry to /etc/puppet/hieradata/production/wso2/common.yaml as follows
     ```   
@@ -177,7 +177,7 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
       ip_address: [your_puppet_master_ip_here]
       hostname: puppet
     ```
-    (This is an Optional Task. You can add any host entries in this way.)
+    (This is an Optional Task. You can add any host entry in this manner..)
 
 ##### 2.2.2. Puppet Agent  
 
