@@ -126,13 +126,13 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
    
    ii. Extract wso2-wso2am_runtime-2.1.0.tar.gz, rename the folder name as wso2am_runtime,  and copy that folder to ```/etc/puppet/environments/production/modules/```.  
       
-   iii. Install the Java module from Puppet Forge [\[2\]](https://forge.puppetlabs.com/7terminals/java).
+   iii. Install the Java module from Puppet Forge - https://forge.puppetlabs.com/7terminals/java
 
        ```bash
        > puppet module install 7terminals-java  
        ```  
-   
-   iv. Install stdlib module from Puppet Forge [\[3\]](https://forge.puppetlabs.com/puppetlabs/stdlib).  
+   **Note:** This is an optional step as by default there is a Java module built into the WSO2 Base Puppet Module. You need to carry out this step only when you need to configure an external Java module. 
+   iv. Install stdlib module from Puppet Forge - https://forge.puppetlabs.com/puppetlabs/stdlib
 
        ```bash
        > puppet module install puppetlabs-stdlib  
