@@ -22,7 +22,7 @@ This guide provides step by step instructions to configure Puppet Master/Agent s
 
 This document contains installation instructions specific to Ubuntu 14.04 LTS.
 
-##Instructions
+## Instructions
 For the ease of understanding, we have divided the instructions into 3 Tasks.  
 - Task 1. Setup two instances  
 - Task 2. Setup Puppet Master and puppet agent  
