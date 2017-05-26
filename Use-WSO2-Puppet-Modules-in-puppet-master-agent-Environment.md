@@ -1,4 +1,4 @@
-##Table of Contents
+## Table of Contents
 
 - [Overview](#overview)
 - [Instructions](#instructions)
@@ -12,7 +12,7 @@
           * [2.2.2. Puppet agent](#222-puppet-agent)
     * [Task 3 - Perform a catalog run to setup product instance](#task-3---set-facter-variables-and-perform-a-puppet-agent-run)
 
-##Overview
+## Overview
 
 This guide provides step by step instructions to configure Puppet Master/Agent setup to run WSO2 products.
 
