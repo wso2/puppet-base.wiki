@@ -60,7 +60,7 @@ wso2::enable_secure_vault: true
 ```
 
 ### Run Puppet agent
-After initially setting up the above configuration, running Puppet agent (or `puppet apply`) consecutively would not need those steps to be repeated. In other words, the above effort is only for the initial setup phase, and manually running Cipher Tool is ideally required only once to be complete. It would be needed again, if the Key Store changes.
+After initially setting up the above configuration, running Puppet agent (or `puppet apply`) consecutively would not need those steps to be repeated. In other words, the above effort is only for the initial setup phase, and manually running Cipher Tool is ideally required only once. It would be needed again, if the Key Store changes.
 
 This enables the Puppet agent to be run over an over again without having to update the templates, and having to restart the WSO2 Service.
 
