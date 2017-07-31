@@ -39,12 +39,12 @@ The above two files can be found at `PRODUCT_HOME/repository/conf/security/` fol
 For Puppet to copy the above two files in to the target location, they have to be first copied in to the Puppet Master location (or wherever `PUPPET_HOME` is), and the `file_list` in Hieradata has to be updated for Puppet to be aware about them.
 
 1. Copy `cipher-tool.properties` and `cipher-text.properties` from the temporary product location to Puppet Master files folder. For example, for WSO2 IS, the copy command would look like the following.
-```
+```bash
 mkdir -p /etc/puppet/environments/production/modules/wso2is/files/configs/repository/conf/security
 cp PRODUCT_HOME/repository/conf/security/cipher-* /etc/puppet/environments/production/modules/wso2is/files/configs/repository/conf/security/
 ```
 2. Create the `password-tmp` file at the following place, and include the Key Store password in it. This file is required by the Secure Vault to decrypt the passwords at runtime.
-```
+```bash
 echo "wso2carbon" >> /etc/puppet/environments/production/modules/wso2is/files/configs/password-tmp
 ```
 3. Uncomment the following lines in the product profile YAML file (ex: `default.yaml`) or WSO2 Common YAML file (`common.yaml`).
