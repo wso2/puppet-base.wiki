@@ -3,22 +3,14 @@
 ## Setting Up Secure Vault Configuration
 With the new release of WSO2 Puppet Base and the corresponding product Puppet Modules, how WSO2 Carbon Secure Vault is applied on the products has been changed. In brief, following steps need to be done in order to use WSO2 Carbon Secure Vault.
 
-1. Manually run Cipher Tool in order to generate `cipher-tool.properties` file and `cipher-text.properties` file.
-2. Copy the above two files in to the Puppet Modules **Files** location.
-3. Create `password-tmp` file in the same **Files** location.
-4. Enable Secure Vault use in Puppet Hiera Modules by setting `wso2::enable_secure_vault` to `true` and adding the above three files as files to be copied from Puppet.
-```yaml
-wso2::file_list:
- - repository/conf/security/cipher-tool.properties
- - repository/conf/security/cipher-text.properties
- - password-tmp
-```
-5. Run Puppet agent.
+1. [Run Cipher Tool Manually](run-cipher-tool-manually)
+2. [Copy Secure Vault files to Puppet folder](copy-secure-vault-files-to-puppet-folder)
+4. [Run Puppet agent](run-puppet-agent)
 
 The aim of this approach is to enable a simpler work flow for Secure Vault in Puppet Modules, without generating too many side effects that might interfere with continuous Puppet runs. Simply, what Puppet does here is to copy a bunch of files related to Secure Vault, and add a Secure Vault required Namespace to XML configuration file elements. This way, Cipher Tool execution is off-loaded from Puppet execution.
 
-### Run Cipher Tool Manually
-The aim of the first step is to generate the `cipher-tool.properties` file and the `cipher-text.properties` file which are needed for the Secure Vault to decipher the passwords.
+### Run Cipher Tool manually
+The aim of the first step is to generate and update the `cipher-tool.properties` file and the `cipher-text.properties` file which are needed for the Secure Vault to decipher the passwords.
 
 A typical `cipher-tool.properties` file would look like the following.
 It contains the information on how Cipher Tool should behave.
