@@ -43,7 +43,7 @@ For Puppet to copy the above two files in to the target location, they have to b
 mkdir -p /etc/puppet/environments/production/modules/wso2is/files/configs/repository/conf/security
 cp PRODUCT_HOME/repository/conf/security/cipher-* /etc/puppet/environments/production/modules/wso2is/files/configs/repository/conf/security/
 ```
-2. Create the `password-tmp` file at the following place, and include the Key Store password in it. This file is required by the Secure Vault to decrypt the passwords at runtime.
+2. Create the `password-tmp` file at the following place, and include the Key Store password in it. This file is required by the Secure Vault to decrypt the passwords at runtime. WSO2 Carbon will delete this file after initially reading the content.
 ```bash
 echo "wso2carbon" >> /etc/puppet/environments/production/modules/wso2is/files/configs/password-tmp
 ```
