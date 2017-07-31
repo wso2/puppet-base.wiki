@@ -1,5 +1,3 @@
-# Using Secure Vault with WSO2 Puppet Modules
-
 ## Setting Up Secure Vault Configuration
 With the new release of WSO2 Puppet Base and the corresponding product Puppet Modules, how WSO2 Carbon Secure Vault is applied on the products has been changed. In brief, following steps need to be done in order to use WSO2 Carbon Secure Vault.
 
