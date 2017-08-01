@@ -169,13 +169,13 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
     
     iii. Copy JDK installation file (e.g.: ```jdk-8u112-linux-x64.tar.gz```) to ```../modules/wso2base/files```  
     
-    iv. Add JDK version (home) and filename information to ```../modules/wso2base/manifests/java.pp```  
+    iv. Add JDK version (home) and filename information to ```<PUPPET_HOME>/hieradata/production/wso2/common.yaml``` under ```wso2::java::source_file``` and ```wso2::java::installation_dir```.  
     
-    v. Add host entry to /etc/puppet/hieradata/production/wso2/common.yaml as follows
+    v. Add any required host entries to /etc/puppet/hieradata/production/wso2/common.yaml as follows
     ```   
-    puppetmaster:
-      ip_address: [your_puppet_master_ip_here]
-      hostname: puppet
+    host.somehost.com:
+      ip_address: <target-ip-address>
+      hostname: host.somehost.com
     ```
     (This is an Optional Task. You can add any host entry in this manner..)
 
