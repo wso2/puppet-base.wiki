@@ -132,6 +132,7 @@ https://docs.puppet.com/puppet/4.5/reference/passenger.html
        > puppet module install 7terminals-java  
        ```  
    **Note:** This is an optional step as by default there is a Java module built into the WSO2 Base Puppet Module. You need to carry out this step only when you need to configure an external Java module. 
+
    iv. Install stdlib module from Puppet Forge - https://forge.puppetlabs.com/puppetlabs/stdlib
 
        ```bash
