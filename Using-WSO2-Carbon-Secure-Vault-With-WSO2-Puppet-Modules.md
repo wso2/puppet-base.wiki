@@ -38,10 +38,11 @@ The above two files can be found at `PRODUCT_HOME/repository/conf/security/` fol
 ### Copy Secure Vault files to Puppet folder
 For Puppet to copy the above two files in to the target location, they have to be first copied in to the Puppet Master location (or wherever `PUPPET_HOME` is), and the `file_list` in Hieradata has to be updated for Puppet to be aware about them.
 
-1. Copy `cipher-tool.properties` and `cipher-text.properties` from the temporary product location to Puppet Master files folder. For example, for WSO2 IS, the copy command would look like the following.
+1. Copy `cipher-tool.properties`, `cipher-text.properties` and `secret-conf.properties` from the temporary product location to Puppet Master files folder. For example, for WSO2 IS, the copy command would look like the following.
 ```bash
 mkdir -p /etc/puppet/environments/production/modules/wso2is/files/configs/repository/conf/security
 cp PRODUCT_HOME/repository/conf/security/cipher-* /etc/puppet/environments/production/modules/wso2is/files/configs/repository/conf/security/
+cp PRODUCT_HOME/repository/conf/security/secret-conf.properties /etc/puppet/environments/production/modules/wso2is/files/configs/repository/conf/security/
 ```
 2. Create the `password-tmp` file at the following place, and include the Key Store password in it. This file is required by the Secure Vault to decrypt the passwords at runtime. WSO2 Carbon will delete this file after initially reading the content.
 ```bash
@@ -49,10 +50,16 @@ echo "wso2carbon" >> /etc/puppet/environments/production/modules/wso2is/files/co
 ```
 3. Uncomment the following lines in the product profile YAML file (ex: `default.yaml`) or WSO2 Common YAML file (`common.yaml`).
 ```yaml
+# File list to be copied to the product folder, if there are changes found in the files, the system
+# service will be restarted
 wso2::file_list:
  - repository/conf/security/cipher-tool.properties
  - repository/conf/security/cipher-text.properties
- - password-tmp
+ - repository/conf/security/secret-conf.properties
+
+# Files to be copied to the product folder when restarting the system service
+wso2::service_refresh_file_list:
+  - password-tmp
 ```
 4. Enable Secure Vault mode in Hiera by setting the following configuration to `true` in product profile YAML file (ex: `/etc/puppet/hieradata/production/wso2/wso2is/pattern-1/default.yaml`)
 ```yaml
@@ -63,6 +70,21 @@ wso2::enable_secure_vault: true
 After initially setting up the above configuration, running Puppet agent (or `puppet apply`) consecutively would not need those steps to be repeated. In other words, the above effort is only for the initial setup phase, and manually running Cipher Tool is ideally required only once. It would be needed again, if the Key Store changes.
 
 This enables the Puppet agent to be run over an over again without having to update the templates, and having to restart the WSO2 Service.
+
+In the puppet agent, open the `/etc/default/puppet` configuration file and set "**START=yes**". `/etc/default/puppet` should be similar to what is shown below:
+
+```bash
+# Defaults for puppet - sourced by /etc/init.d/puppet
+
+# Enable puppet agent service?
+# Setting this to "yes" allows the puppet agent service to run.
+# Setting this to "no" keeps the puppet agent service from running.
+START=yes
+
+# Startup options
+DAEMON_OPTS=""
+```
+Run the following commands in the puppet agent
 
 ```
 puppet agent --enable
