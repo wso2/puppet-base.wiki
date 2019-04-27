@@ -1,5 +1,7 @@
 Follow these steps to setup the development environment to easily test a WSO2 product Puppet module.
 
+**Note:** This is only for developing puppet modules and testing puppet modules locally. If you want to set up a Puppet environment with Puppet master and Puppet Agent for production environment, please follow [this guide](https://github.com/wso2/puppet-base/wiki/Use-WSO2-Puppet-Modules-in-puppet-master-agent-Environment---v1.0.0) 
+
 - Install [VirtualBox](https://www.virtualbox.org/wiki/Downloads)
 - Install [Vagrant](https://www.vagrantup.com/downloads.html)
 - Clone the puppet-common repository [wso2/puppet-common](https://github.com/wso2/puppet-common)
